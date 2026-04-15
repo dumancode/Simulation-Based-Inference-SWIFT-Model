@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+ckpts*/
+*.h5
+*.keras
+.env
+.venv/

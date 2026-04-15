@@ -1,0 +1,6 @@
+bayesflow
+tensorflow
+pandas
+numpy
+matplotlib
+seaborn
